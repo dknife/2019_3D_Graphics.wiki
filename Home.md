@@ -45,7 +45,7 @@
 
 [강의 1: 그래픽스 소개](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec2_GraphicsIntro.pdf)
 
-[강의 2: OpenGL 소개](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+[강의 2: OpenGL 소개](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
 ### 실습 
 
