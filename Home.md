@@ -55,4 +55,4 @@
 
 [[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
 
-[[실습 2-2: 함수의 구현]]
+[[실습 2-2: 함수의 구현|2019Graphics_simplePython01]]
