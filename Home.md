@@ -52,3 +52,5 @@
 실습 1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
 
 실습 2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
+
+[실습 3|간단한 파이썬 프로그래밍]
