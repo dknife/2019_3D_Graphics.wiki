@@ -53,4 +53,6 @@
 
 실습 2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
 
-[[실습 3: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
+[[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
+
+[[실습 2-2: 함수의 구현]]
