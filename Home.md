@@ -56,3 +56,6 @@
 [[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
 
 [[실습 2-2: 함수의 구현|2019Graphics_simplePython01]]
+
+[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
+
