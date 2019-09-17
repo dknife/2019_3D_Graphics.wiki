@@ -64,3 +64,5 @@
 [[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
 
 [[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop]]
+
+[[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_glutMainLoop]]
