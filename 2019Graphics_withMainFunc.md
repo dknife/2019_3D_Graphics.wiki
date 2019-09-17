@@ -9,15 +9,21 @@ def disp():
     glFlush()
 
 def main() :
-    ## OpenGL을 사용해 봅시다.
+    ## 윈도 초기화
     glutInit(sys.argv)
     glutInitDisplayMode(GLUT_SINGLE | GLUT_RGBA)
     glutInitWindowPosition(0, 0)
     glutInitWindowSize(400, 400)
+    ## 윈도 생성
     glutCreateWindow(b"My OpenGL Window")
+
+    ## 버퍼 지우기 색 지정 (그리기와 관련된 초기화)
     glClearColor(0.0, 0.0, 1.0, 1.0) # RGBA
+
+    ## 콜백 함수 등록
     glutDisplayFunc(disp)
 
+    ## 메인 루프 진입
     glutMainLoop()
 
 main()
