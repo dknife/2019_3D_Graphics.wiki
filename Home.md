@@ -59,3 +59,6 @@
 
 [[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
 
+#### 실습 3
+
+[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
