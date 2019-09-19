@@ -59,6 +59,14 @@
 
 [[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
 
+#### 2분반 실습
+
+[[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]]
+
+[[실습 2-2: 함수의 구현|2019Graphics_simplePython0102]]
+
+[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest02]]
+
 #### 실습 3
 
 [[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
