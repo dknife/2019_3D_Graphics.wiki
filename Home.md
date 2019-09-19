@@ -61,7 +61,9 @@
 
 #### 2분반 실습
 
-[[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]]
+[[실습 2-1a: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]] - 기초, 조건 분기
+
+[[실습 2-1b: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002b]] - 반복문 (for)
 
 [[실습 2-2: 함수의 구현|2019Graphics_simplePython0102]]
 
