@@ -31,4 +31,15 @@ for i in range(0, len(arr)):
 for e in arr:
     print(e)
 
+
+arr = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+# while 문을 이용하여 arr의 합을 구하라.
+sum = 0
+idx = 0
+while idx < len(arr):
+    sum += arr[idx]
+    idx += 1
+print(sum)
+
 ```
