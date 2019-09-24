@@ -100,3 +100,5 @@
 [[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
 
 [[실습 4-6: keyboard 콜백 함수의 등록|2019Graphics_keyboardFunc]]
+
+[[실습 4-7: 깊이 버퍼의 사용|2019Graphics_depthBuffer]]
