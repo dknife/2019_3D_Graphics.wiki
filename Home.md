@@ -51,9 +51,13 @@
 
 ### 실습 1,2
 
-실습 1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
+#### 분반 1,2
 
-실습 2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
+실습 1-1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
+
+실습 1-2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
+
+#### 분반 1
 
 [[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
 
@@ -61,7 +65,7 @@
 
 [[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
 
-#### 2분반 실습
+#### 분반 2
 
 [[실습 2-1a: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]] - 기초, 조건 분기
 
