@@ -96,3 +96,5 @@
 [[실습 4-3: idle 콜백 함수의 추가|2019Graphics_simpleTriwPMmatricesIdleFunc]]
 
 [[실습 4-4: 모델뷰 행렬을 바꾸어 입체 확인|2019Graphics_modelViewAni]]
+
+[[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
