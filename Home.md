@@ -47,6 +47,8 @@
 
 [강의 2: OpenGL 소개](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
+[강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+
 ### 실습 
 
 실습 1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
