@@ -96,10 +96,14 @@
 
 [[실습 4-3: idle 콜백 함수의 추가|2019Graphics_simpleTriwPMmatricesIdleFunc]]
 
+##### 입체 공간의 관찰과 키보드를 통한 카메라 간단 제어
+
 [[실습 4-4: 모델뷰 행렬을 바꾸어 입체 확인|2019Graphics_modelViewAni]]
 
 [[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
 
 [[실습 4-6: keyboard 콜백 함수의 등록|2019Graphics_keyboardFunc]]
+
+##### 깊이 버퍼를 활용한 3D 공간 관찰
 
 [[실습 4-7: 깊이 버퍼의 사용|2019Graphics_depthBuffer]]
