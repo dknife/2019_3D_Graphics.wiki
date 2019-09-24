@@ -89,6 +89,7 @@
 
 #### 분반 1
 
+##### 행렬 모드 
 [[실습 4-1: 간단한 삼각형 그리기|2019Graphics_simpleTri]]
 
 [[실습 4-2: 투영/모델뷰 행렬의 적용|2019Graphics_simpleTriwPMmatrices]]
