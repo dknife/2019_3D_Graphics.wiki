@@ -47,7 +47,7 @@
 
 [강의 2: OpenGL 소개](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 
-[강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec4_OpenGLTransform.pdf)
+[강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
 ### 실습 
 
