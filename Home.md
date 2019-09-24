@@ -49,7 +49,7 @@
 
 [강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
-### 실습 
+### 실습 1,2
 
 실습 1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
 
@@ -71,7 +71,9 @@
 
 [[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest02]]
 
-#### 실습 3
+### 실습 3
+
+#### 분반 1
 
 [[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
 
@@ -82,3 +84,7 @@
 [[실습 3-4: 프리미티브를 활용하는 코드로 개선|2019Graphics_withPrimitives00]]
 
 [[실습 3-5: 프리미티브를 활용한 그리기 연습|2019Graphics_withPrimitives01]]
+
+### 실습 4
+
+#### 분반 1
