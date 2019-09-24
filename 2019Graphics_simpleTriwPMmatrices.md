@@ -1,4 +1,5 @@
 ``` python
+# 2019.09.24 - 강영민
 # OpenGL을 사용할 수 있도록 모듈을 import 한다
 from OpenGL.GLUT import *
 from OpenGL.GL import *
