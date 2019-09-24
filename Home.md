@@ -49,13 +49,16 @@
 
 [강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
-### 실습 1,2
+### 실습 1
 
 #### 분반 1,2
 
 실습 1-1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
 
 실습 1-2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
+
+
+### 실습 2
 
 #### 분반 1
 
