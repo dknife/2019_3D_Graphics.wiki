@@ -98,3 +98,5 @@
 [[실습 4-4: 모델뷰 행렬을 바꾸어 입체 확인|2019Graphics_modelViewAni]]
 
 [[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
+
+[[실습 4-6: keyboard 콜백 함수의 등록|2019Graphics_keyboardFunc]]
