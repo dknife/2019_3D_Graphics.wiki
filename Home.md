@@ -92,6 +92,13 @@
 
 [[실습 3-5: 프리미티브를 활용한 그리기 연습|2019Graphics_withPrimitives01]]
 
+#### 분반 2
+
+[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop2]]
+
+[[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop2]]
+
+
 ### 실습 4
 
 #### 분반 1
