@@ -11,9 +11,6 @@ glutInitWindowSize(250, 250)
 glutInitWindowPosition(100, 100)
 glutCreateWindow(b"OpenGL Start")
 
-#while True:
-#    a = 1 # 무의미한 일
-glutDisplayFunc(displkasdflkjalsdflj)
-glutMainLoop()
-
+while True:
+    a = 1 # 무의미한 일
 ```
