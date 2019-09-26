@@ -4,6 +4,18 @@ from OpenGL.GL import *
 from OpenGL.GLU import *
 import math
 
+def drawNGon(n, radius, dx, dy):
+    glColor3f(1, 1, 1)
+    glBegin(GL_POLYGON)
+    for i in range(0, n):
+        rad = 3.141592*2 * i/n
+        x = radius * math.cos(rad)
+        y = radius * math.sin(rad)
+        glVertex3f(x + dx, y + dy, 0.0)
+    glEnd()
+
+
+
 def drawCircle(radius, dx, dy):
     glColor3f(1, 1, 1)
     glBegin(GL_POLYGON)
@@ -19,7 +31,7 @@ def display():
     glClear(GL_COLOR_BUFFER_BIT)
 
     drawCircle(0.25, 0.5, 0.5)
-    drawCircle(0.15, -.5, 0.75)
+    drawNGon(6,0.15, -.5, 0.75)
     glBegin(GL_TRIANGLES)
     glColor3f(1,0,0)
     glVertex3f(0.0, 0.5, 0.0)
