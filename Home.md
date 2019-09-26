@@ -106,6 +106,9 @@
 
 [[실습 3-6: 프레임버퍼 설정과 지우기 포함|2019Graphics_withDrawFramebuffer]]
 
+[[실습 3-7: 임의의 크기, 위치를 갖는 원을 그리는 함수의 구현|2019Graphics_withCircles]]
+
+
 
 ### 실습 4
 
