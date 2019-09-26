@@ -102,6 +102,8 @@
 
 [[실습 3-4: display 함수에 삼각형을 그리게 했지만 그려지지 않는 코드|2019Graphics_withDrawFail]]
 
+[[실습 3-4: display 함수에 삼각형을 프레임버퍼에 그린 뒤, glFlush로 모니터로 보냄|2019Graphics_withDrawSuccess]]
+
 
 ### 실습 4
 
