@@ -100,6 +100,8 @@
 
 [[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_withMainFunc2]]
 
+[[실습 3-4: display 함수에 삼각형을 그리게 했지만 그려지지 않는 코드|2019Graphics_withDrawFail]]
+
 
 ### 실습 4
 
