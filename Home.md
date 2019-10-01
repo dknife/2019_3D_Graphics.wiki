@@ -49,6 +49,8 @@
 
 [[실습 5-7: 지역좌표계를 그려서 확인하는 코드|2019Graphics_4TeapotsLocalAxes]]
 
+[[실습 5-6: 지역좌표계를 통해 변환을 다루는 연습|2019Graphics_4TeapotsLocalAxes2]]
+
 
 ### 실습 4
 
