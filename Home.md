@@ -31,6 +31,8 @@
 
 [[실습 5-2: 카메라 설정 추가|2019Graphics_simpleTeapotWCam]]
 
+[[실습 5-3: idle 콜백을 이용한 카메라 위치 애니메이션|2019Graphics_simpleTeapotWCamAni]]
+
 
 ### 실습 4
 
