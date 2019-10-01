@@ -33,6 +33,8 @@
 
 [[실습 5-3: idle 콜백을 이용한 카메라 위치 애니메이션|2019Graphics_simpleTeapotWCamAni]]
 
+[[실습 5-3: 깊이 버퍼를 이용한 물체 가리기 완성|2019Graphics_simpleTeapotWCamAni2]]
+
 
 ### 실습 4
 
