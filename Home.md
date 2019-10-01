@@ -43,6 +43,11 @@
 
 [[실습 5-5: 변환을 이용한 애니메이션 (rotation + scale)|2019Graphics_simpleTeapotWTransformAnimation]]
 
+###### 복합 객체 변환
+
+[[실습 5-6: 네 개의 주전자에 서로 다른 변환 적용|2019Graphics_4Teapots]]
+
+
 ### 실습 4
 
 #### 분반 1
