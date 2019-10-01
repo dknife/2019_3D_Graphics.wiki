@@ -41,6 +41,8 @@
 
 [[실습 5-4: 간단한 변환 적용|2019Graphics_simpleTeapotWTransform]]
 
+[[실습 5-5: 변환을 이용한 애니메이션|2019Graphics_simpleTeapotWTransformAnimation]]
+
 ### 실습 4
 
 #### 분반 1
