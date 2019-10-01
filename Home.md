@@ -47,6 +47,8 @@
 
 [[실습 5-6: 네 개의 주전자에 서로 다른 변환 적용|2019Graphics_4Teapots]]
 
+[[실습 5-7: 지역좌표계를 그려서 확인하는 코드|2019Graphics_4TeapotsLocalAxes]]
+
 
 ### 실습 4
 
