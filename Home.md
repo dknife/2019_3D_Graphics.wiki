@@ -11,6 +11,100 @@
 게임 프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 지음 / GS인터비전 (출판사)
 
 
+### 실습 4
+
+#### 분반 1
+
+##### 행렬 모드 
+[[실습 4-1: 간단한 삼각형 그리기|2019Graphics_simpleTri]]
+
+[[실습 4-2: 투영/모델뷰 행렬의 적용|2019Graphics_simpleTriwPMmatrices]]
+
+[[실습 4-3: idle 콜백 함수의 추가|2019Graphics_simpleTriwPMmatricesIdleFunc]]
+
+##### 입체 공간의 관찰과 키보드를 통한 카메라 간단 제어
+
+[[실습 4-4: 모델뷰 행렬을 바꾸어 입체 확인|2019Graphics_modelViewAni]]
+
+[[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
+
+[[실습 4-6: keyboard 콜백 함수의 등록|2019Graphics_keyboardFunc]]
+
+##### 깊이 버퍼를 활용한 3D 공간 관찰
+
+[[실습 4-7: 깊이 버퍼의 사용|2019Graphics_depthBuffer]]
+
+### 실습 3
+
+#### 분반 1
+
+[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
+
+[[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop]]
+
+[[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_withMainFunc]]
+
+[[실습 3-4: 프리미티브를 활용하는 코드로 개선|2019Graphics_withPrimitives00]]
+
+[[실습 3-5: 프리미티브를 활용한 그리기 연습|2019Graphics_withPrimitives01]]
+
+#### 분반 2
+
+[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop2]]
+
+[[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop2]]
+
+[[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_withMainFunc2]]
+
+[[실습 3-4: display 함수에 삼각형을 그리게 했지만 그려지지 않는 코드|2019Graphics_withDrawFail]]
+
+[[실습 3-5: display 함수에 삼각형을 프레임버퍼에 그린 뒤, glFlush로 모니터로 보냄|2019Graphics_withDrawSuccess]]
+
+[[실습 3-6: 프레임버퍼 설정과 지우기 포함|2019Graphics_withDrawFramebuffer]]
+
+[[실습 3-7: 임의의 크기, 위치를 갖는 원을 그리는 함수의 구현|2019Graphics_withCircles]]
+
+### 실습 2
+
+#### 분반 1
+
+[[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
+
+[[실습 2-2: 함수의 구현|2019Graphics_simplePython01]]
+
+[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
+
+#### 분반 2
+
+[[실습 2-1a: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]] - 기초, 조건 분기
+
+[[실습 2-1b: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002b]] - 반복문 (for, for each, while)
+
+[[실습 2-2: 함수의 구현|2019Graphics_simplePython0102]]
+
+[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest02]]
+
+
+### 실습 1
+
+
+#### 분반 1,2
+
+실습 1-1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
+
+실습 1-2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
+
+
+
+
+
+
+
+
+
+
+
+
 #### 실습 환경
 
 [Python](https://www.python.org/downloads/) download and install
@@ -57,86 +151,3 @@
 
 [강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
-### 실습 1
-
-#### 분반 1,2
-
-실습 1-1: python을 설치하기 (64bit) - notepad를 이용한 프로그램 작성
-
-실습 1-2: python IDE를 이용한 코딩 연습 - 파이썬 프로그램의 특징 (세미콜론, entry point, funcitons)
-
-
-### 실습 2
-
-#### 분반 1
-
-[[실습 2-1: 간단한 파이썬 프로그래밍|2019Graphics_simplePython00]]
-
-[[실습 2-2: 함수의 구현|2019Graphics_simplePython01]]
-
-[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest]]
-
-#### 분반 2
-
-[[실습 2-1a: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002]] - 기초, 조건 분기
-
-[[실습 2-1b: 간단한 파이썬 프로그래밍|2019Graphics_simplePython0002b]] - 반복문 (for, for each, while)
-
-[[실습 2-2: 함수의 구현|2019Graphics_simplePython0102]]
-
-[[실습 2-3: 오픈지엘 환경 테스트|2019Graphics_openglTest02]]
-
-### 실습 3
-
-#### 분반 1
-
-[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop]]
-
-[[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop]]
-
-[[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_withMainFunc]]
-
-[[실습 3-4: 프리미티브를 활용하는 코드로 개선|2019Graphics_withPrimitives00]]
-
-[[실습 3-5: 프리미티브를 활용한 그리기 연습|2019Graphics_withPrimitives01]]
-
-#### 분반 2
-
-[[실습 3-1: 오픈지엘 윈도우 띄우기 (무한루프 사용)|2019Graphics_infiniteLoop2]]
-
-[[실습 3-2: glutMainLoop을 이용한 루프 진입과 디스플레이 콜백의 등록|2019Graphics_glutMainLoop2]]
-
-[[실습 3-3: main 함수를 둔 구조로 변경|2019Graphics_withMainFunc2]]
-
-[[실습 3-4: display 함수에 삼각형을 그리게 했지만 그려지지 않는 코드|2019Graphics_withDrawFail]]
-
-[[실습 3-5: display 함수에 삼각형을 프레임버퍼에 그린 뒤, glFlush로 모니터로 보냄|2019Graphics_withDrawSuccess]]
-
-[[실습 3-6: 프레임버퍼 설정과 지우기 포함|2019Graphics_withDrawFramebuffer]]
-
-[[실습 3-7: 임의의 크기, 위치를 갖는 원을 그리는 함수의 구현|2019Graphics_withCircles]]
-
-
-
-### 실습 4
-
-#### 분반 1
-
-##### 행렬 모드 
-[[실습 4-1: 간단한 삼각형 그리기|2019Graphics_simpleTri]]
-
-[[실습 4-2: 투영/모델뷰 행렬의 적용|2019Graphics_simpleTriwPMmatrices]]
-
-[[실습 4-3: idle 콜백 함수의 추가|2019Graphics_simpleTriwPMmatricesIdleFunc]]
-
-##### 입체 공간의 관찰과 키보드를 통한 카메라 간단 제어
-
-[[실습 4-4: 모델뷰 행렬을 바꾸어 입체 확인|2019Graphics_modelViewAni]]
-
-[[실습 4-5: gluPerspective와 gluLookAt의 사용|2019Graphics_gluPerspectiveAndLookAt]]
-
-[[실습 4-6: keyboard 콜백 함수의 등록|2019Graphics_keyboardFunc]]
-
-##### 깊이 버퍼를 활용한 3D 공간 관찰
-
-[[실습 4-7: 깊이 버퍼의 사용|2019Graphics_depthBuffer]]
