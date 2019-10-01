@@ -29,6 +29,8 @@
 
 [[실습 5-1: 간단한 주전자 그리기|2019Graphics_simpleTeapot]]
 
+[[실습 5-2: 카메라 설정 추가|2019Graphics_simpleTeapotWCam]]
+
 
 ### 실습 4
 
