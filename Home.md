@@ -27,6 +27,8 @@
 
 #### 분반 1
 
+###### 복습
+
 [[실습 5-1: 간단한 주전자 그리기|2019Graphics_simpleTeapot]]
 
 [[실습 5-2: 카메라 설정 추가|2019Graphics_simpleTeapotWCam]]
@@ -35,6 +37,9 @@
 
 [[실습 5-3: 깊이 버퍼를 이용한 물체 가리기 완성|2019Graphics_simpleTeapotWCamAni2]]
 
+###### 변환 기본
+
+[[실습 5-4: 간단한 변환 적용|2019Graphics_simpleTeapotWTransform]]
 
 ### 실습 4
 
