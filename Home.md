@@ -53,6 +53,8 @@
 
 [[공전궤도 그리기를 위한 원 그리기 함수|2019Graphics_drawCircleForSolarSys]]
 
+[[실습 6-9: 공전면 그리기가 포함된 행성계|2019Graphcis_SolarSys2]]
+
 ### 실습 5
 
 #### 분반 1
