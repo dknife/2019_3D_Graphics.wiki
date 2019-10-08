@@ -27,6 +27,8 @@
 
 #### 분반 1
 
+[[실습 기본 코드|2019_xform_stack_basics]]
+
 [[실습 6-1: 지역 좌표계 중심의 모델링으로 로봇팔 만들어 보기|2019Graphics_localCoordRobot]]
 
 [[실습 6-2: 로봇의 팔이 길이지게 변형|2019Graphics_localCoordRobotWithScale]]
