@@ -37,6 +37,9 @@
 
 [[실습 6-4: glPushMatrix-glPopMatrix를 이용한 로봇 만들기|2019Graphics_glPushPopMatrix]]
 
+##### 복잡한 로봇 만들기
+
+[[실습 6-5: 몸체, 상박, 하박, 손1, 손2로 구성된 로봇|2019Graphcis_ComplexRobot]
 ### 실습 5
 
 #### 분반 1
