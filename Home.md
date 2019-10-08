@@ -23,6 +23,12 @@
 
 게임 프로그래머를 위한 수학과 OpenGL 프로그래밍 - 강영민 지음 / GS인터비전 (출판사)
 
+### 실습 6
+
+#### 분반 1
+
+[[실습 6-1: glPushMatrix-glPopMatrix를 이용한 변환|2019Graphics_glPushPopMatrix]]
+
 ### 실습 5
 
 #### 분반 1
