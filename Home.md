@@ -234,4 +234,4 @@
 
 [강의 3: 변환](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec4_OpenGLTransform.pdf)
 
-[강의 4: 조명](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec6_OGLLightingA.pdf)
+[강의 4: 조명](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
