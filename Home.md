@@ -82,6 +82,8 @@
 
 [[실습 5-4: Idle 콜백을 적용하기|2019Graphics_simpleTeapotIdleCallback02]]
 
+[[실습 5-5: 깊이버퍼가 사용되지 않은 결과|2019Graphics_simpleTeapotNoDepth]]
+
 #### 분반 1
 
 ###### 복습
