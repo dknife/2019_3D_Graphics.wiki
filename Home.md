@@ -78,6 +78,8 @@
 
 [[실습 5-2: 투영행렬과 모델뷰 행렬 바꾸기|2019Graphics_simpleTeapotwMatrices02]]
 
+[[실습 5-3: 원근 카메라 사용|2019Graphics_simpleTeapotwMatrices022]]
+
 #### 분반 1
 
 ###### 복습
