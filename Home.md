@@ -92,6 +92,8 @@
 
 [[실습 5-7: 간단한 이동과 회전|2019Graphics_simpleTeapotxform]]
 
+[[실습 5-8: 누적된 이동 변환|2019Graphics_simpleTeapotxform_xlate02]]
+
 #### 분반 1
 
 ###### 복습
