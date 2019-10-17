@@ -84,6 +84,9 @@
 
 [[실습 5-5: 깊이버퍼가 사용되지 않은 결과|2019Graphics_simpleTeapotNoDepth]]
 
+[[실습 5-6: 깊이 버퍼를 이용한 결과|2019Graphics_simpleTeapotDEPTH022]]
+
+
 #### 분반 1
 
 ###### 복습
