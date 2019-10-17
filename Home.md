@@ -80,6 +80,8 @@
 
 [[실습 5-3: 원근 카메라 사용|2019Graphics_simpleTeapotwMatrices022]]
 
+[[실습 5-4: Idle 콜백을 적용하기|2019Graphics_simpleTeapotIdleCallback02]]
+
 #### 분반 1
 
 ###### 복습
