@@ -76,6 +76,8 @@
 
 [[실습 5-1: 간단한 주전자 그리기|2019Graphics_simpleTeapot]]
 
+[[실습 5-2: 투영행렬과 모델뷰 행렬 바꾸기|2019Graphics_simpleTeapotwMatrices02]]
+
 #### 분반 1
 
 ###### 복습
