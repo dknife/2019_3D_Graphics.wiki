@@ -94,6 +94,10 @@
 
 [[실습 5-8: 누적된 이동 변환|2019Graphics_simpleTeapotxform_xlate02]]
 
+##### 복합 변환
+
+[[실습 5-9: 전역 변환을 고려하여 모델링|2019Graphics_simpleTeapotsCTM02]]
+
 #### 분반 1
 
 ###### 복습
