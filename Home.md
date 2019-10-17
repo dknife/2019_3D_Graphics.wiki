@@ -98,6 +98,8 @@
 
 [[실습 5-9: 전역 변환을 고려하여 모델링|2019Graphics_simpleTeapotsCTM02]]
 
+[[실습 5-10: 지역 좌표계를 기준으로 모델링하기|2019Graphics_simpleTeapotsLocalCoordSys02]]
+
 #### 분반 1
 
 ###### 복습
