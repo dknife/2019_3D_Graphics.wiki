@@ -74,6 +74,8 @@
 
 #### 분반 2
 
+##### 복습
+
 [[실습 5-1: 간단한 주전자 그리기|2019Graphics_simpleTeapot]]
 
 [[실습 5-2: 투영행렬과 모델뷰 행렬 바꾸기|2019Graphics_simpleTeapotwMatrices02]]
@@ -86,6 +88,9 @@
 
 [[실습 5-6: 깊이 버퍼를 이용한 결과|2019Graphics_simpleTeapotDEPTH022]]
 
+##### 기본 변환
+
+[[실습 5-7: 간단한 이동과 회전|2019Graphics_simpleTeapotxform]]
 
 #### 분반 1
 
