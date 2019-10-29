@@ -50,8 +50,6 @@ def disp():
     gluLookAt(0.0, 0.0, 4.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0)
     LightPositioning()
 
-    drawLight(light_position, light_diffuse)
-
     angle += 0.05
 
     glPushMatrix()
