@@ -90,6 +90,8 @@
 
 [[실습 6-4: 항성과 행성 기본 코드|2019Graphcis_SolarSys0]]
 
+[[실습 6-5: 태양 주위를 도는 지구와 그 지구를 도는 달|2019Graphcis_SolarSys021]]
+
 [[공전궤도 그리기를 위한 원 그리기 함수|2019Graphics_drawCircleForSolarSys]]
 
 
