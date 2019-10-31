@@ -21,8 +21,8 @@ def clock_back(radius):
     glBegin(GL_POLYGON)
     for i in range(0, 360, 5):
         rad = math.radians(i)
-        x = math.cos(rad)
-        y = math.sin(rad)
+        x = radius*math.cos(rad)
+        y = radius*math.sin(rad)
         glVertex3f(x, y, -0.1)
     glEnd()
 
