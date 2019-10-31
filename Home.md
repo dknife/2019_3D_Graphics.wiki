@@ -81,6 +81,8 @@
 
 [[실습 6-2: 크기 변경이 추가되었을 때, 원활한 모델링을 위해 glPushMatrix()와 glPopMatrix() 사용하기|2019Graphics_localCoordRobot3]]
 
+[[실습 6-3: 계층적 모델링을 통한 로봇 구조 만들기|2019Graphics_localCoordRobot4]]
+
 
 #### 분반 1
 
