@@ -94,6 +94,8 @@
 
 [[공전궤도 그리기를 위한 원 그리기 함수|2019Graphics_drawCircleForSolarSys]]
 
+[[실습 6-6: 공전 궤도를 그린 버전|2019Graphcis_SolarSys022]]
+
 
 #### 분반 1
 
