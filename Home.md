@@ -71,6 +71,10 @@
 
 [[2분반 중간고사 문제 해결 0 단계|2019_midterm_basics]]
 
+[[실습 기본 코드|2019_xform_stack_basics]]
+
+[[실습 6-1: 지역 좌표계 중심의 모델링으로 로봇팔 만들어 보기|2019Graphics_localCoordRobot2]]
+
 #### 분반 1
 
 [[실습 기본 코드|2019_xform_stack_basics]]
