@@ -79,6 +79,7 @@
 
 [[실습 6-1: 지역 좌표계 중심의 모델링으로 로봇팔 만들어 보기|2019Graphics_localCoordRobot2]]
 
+[[실습 6-2: 크기 변경이 추가되었을 때, 원활한 모델링을 위해 glPushMatrix()와 glPopMatrix() 사용하기|2019Graphics_localCoordRobot3]]
 
 
 #### 분반 1
