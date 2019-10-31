@@ -90,6 +90,9 @@
 
 [[실습 6-4: 항성과 행성 기본 코드|2019Graphcis_SolarSys0]]
 
+[[공전궤도 그리기를 위한 원 그리기 함수|2019Graphics_drawCircleForSolarSys]]
+
+
 #### 분반 1
 
 [[실습 기본 코드|2019_xform_stack_basics]]
