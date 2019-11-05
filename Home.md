@@ -36,7 +36,11 @@
 
 [[메시 데이터 기본|2019_GraphicsMeshDrawBasic]]
 
-[[테스트용 메시|mesh_galleon]] | [[자료출처]](https://people.sc.fsu.edu/~jburkardt/data/ply/ply.html)
+[[테스트용 메시|mesh_galleon]]  
+
+[메시 데이터 다운로드](https://drive.google.com/file/d/1M-simlKwt6rQLUwMEvV7DZlc8ZQiggsP/view?usp=sharing)
+
+ | [[자료출처]](https://people.sc.fsu.edu/~jburkardt/data/ply/ply.html)
 
 [[실습 1 간단한 그리기 코드|2019Graphics_class01_mesh00]]
 
