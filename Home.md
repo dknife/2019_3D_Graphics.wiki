@@ -36,6 +36,8 @@
 
 [[메시 데이터 기본|2019_GraphicsMeshDrawBasic]]
 
+[[테스트용 메시|mesh_galleon]]
+
 ### 실습 8 조명2
 
 #### 분반 1
