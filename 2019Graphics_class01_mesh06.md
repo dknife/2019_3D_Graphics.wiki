@@ -38,11 +38,26 @@ class Mesh:
             length = [self.Mx-self.mx, self.My-self.my, self.Mz-self.mz]
 
             if normalize is True:
-                # 가장 긴 축을 찾는다.
+                # 가장 긴 축의 길이를 찾는다.
+                if length[0] >= length[1]:
+                    maxLen = length[0]
+                else:
+                    maxLen = length[1]
+                if length[2] > maxLen:
+                    maxLen = length[2]
 
                 # 모든 좌표에 대해
-                # 물체의 중심이 원점으로 옮겨지도록 이동한다.
-                # 가장 긴 축이 1이 되도록 크기를 바꾼다.
+                for i in range(self.nV):
+                    x, y, z = self.verts[i*3: i*3+3]
+                    # 물체의 중심이 원점으로 옮겨지도록 이동한다.
+                    x -= center[0]
+                    y -= center[1]
+                    z -= center[2]
+                    # 가장 긴 축이 1이 되도록 크기를 바꾼다.
+                    x /= maxLen
+                    y /= maxLen
+                    z /= maxLen
+                    self.verts[i*3:i*3+3] = [x, y, z]
 
 
             self.nF = int(next(mesh))
@@ -66,11 +81,12 @@ class Mesh:
         glEnd()
 
     def drawWire(self):
-        glBegin(GL_LINE_LOOP)
+        
         for i in range(self.nF):
+            glBegin(GL_LINE_LOOP)
             i0, i1, i2 = self.faces[i * 3: i * 3 + 3]
             glVertex3fv(self.verts[i0 * 3: i0 * 3 + 3])
             glVertex3fv(self.verts[i1 * 3: i1 * 3 + 3])
             glVertex3fv(self.verts[i2 * 3: i2 * 3 + 3])
-        glEnd()
+            glEnd()
 ```
