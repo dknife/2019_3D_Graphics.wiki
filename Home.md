@@ -38,7 +38,7 @@
 
 [[테스트용 메시|mesh_galleon]] | [[자료출처]](https://people.sc.fsu.edu/~jburkardt/data/ply/ply.html)
 
-[[실습 1 간단한 그리기 코드|2019Graphics_class01_mesh00]
+[[실습 1 간단한 그리기 코드|2019Graphics_class01_mesh00]]
 
 ### 실습 8 조명2
 
