@@ -1,14 +1,4 @@
-### myMesh.txt
-```
-4
-0.0 1.0 -1.0
--1.0 0.0 0.0
-0.0 1.0 1.0
-1.0 0.0 0.0
-2
-0 1 2
-0 2 3
-```
+[테스트 메시 데이터 다운로드](https://drive.google.com/file/d/1M-simlKwt6rQLUwMEvV7DZlc8ZQiggsP/view?usp=sharing) | [[자료출처]](https://people.sc.fsu.edu/~jburkardt/data/ply/ply.html)
 
 ### Mesh.py
 ``` python
@@ -74,7 +64,7 @@ myMesh = Mesh.Mesh()
 print(myMesh.nV)
 print(myMesh.nF)
 
-myMesh.load('myMesh.txt')
+myMesh.load('galleon.txt', ply=True)
 print(myMesh.nV)
 print(myMesh.nF)
 
@@ -83,7 +73,7 @@ def cameraLensSet():
     # camera lens 설정
     glMatrixMode(GL_PROJECTION)
     glLoadIdentity()  # 기본 렌즈 설정
-    gluPerspective(60, 1.0, 0.1, 100)  # y 시야각, 종횡비, 가까운 면, 먼 면
+    gluPerspective(60, 1.0, 0.1, 10000)  # y 시야각, 종횡비, 가까운 면, 먼 면
 
 def disp():
 
@@ -94,7 +84,7 @@ def disp():
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
 
-    gluLookAt(2.0, 2.0, 3.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0)
+    gluLookAt(600, -700, 500, 0.0, -300.0, 0.0, 0.0, 0.0, 1.0)
     glutWireCube(1.0)
     myMesh.drawWire()
 
