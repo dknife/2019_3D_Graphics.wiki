@@ -84,6 +84,9 @@
 
 [[실습 기본 코드|2019_lighting_basics]]
 
+[[실습 7-1: 기본 조명 만들기 - 조명 켜기, 난반사, 정반사|2019Graphics_lighting02_0]]
+
+
 #### 분반 1
 
 [[실습 기본 코드|2019_lighting_basics]]
