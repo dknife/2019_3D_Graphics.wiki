@@ -1,3 +1,4 @@
+### 간략화된 코드
 ``` python
 from OpenGL.GLUT import *
 from OpenGL.GLU import *
@@ -58,4 +59,9 @@ class Mesh:
             glVertex3fv(self.verts[i1 * 3: i1 * 3 + 3])
             glVertex3fv(self.verts[i2 * 3: i2 * 3 + 3])
             glEnd()
+```
+
+### 이전 코드
+``` python
+
 ```
