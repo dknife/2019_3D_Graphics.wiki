@@ -185,7 +185,7 @@ def disp():
             turn = random.random()*180-90
             glRotatef(turn, 0.0, 1.0, 0.0)
             glColor3f(random.random(), random.random(), random.random())
-            myMesh.drawPoints_fast()
+            myMesh.drawFaces_fast()
             glPopMatrix()
 
     glFlush()
