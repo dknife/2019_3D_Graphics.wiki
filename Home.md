@@ -36,6 +36,8 @@
 
 [[실습 1 NumPy를 이용하여 메시 읽기 코드 간략화|2019Graphics_class01_mesh10_1]]
 
+[[실습 2 메시 읽고 그리기 실습 복습|2019Graphics_class01_mesh10_2]]
+
 
 ### 실습 9 메시
 
