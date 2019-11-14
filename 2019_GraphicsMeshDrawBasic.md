@@ -68,8 +68,8 @@ from math import *
 import numpy as np
 
 
-def myDisplay():
-    
+def disp():
+
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
@@ -88,9 +88,9 @@ def GLInit() :
     glEnable(GL_LIGHT0)
 
 
-def main(arg) :
+def main() :
     # opengl glut initialization
-    glutInit(arg)
+    glutInit(sys.argv)
 
     # window setting
     glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
@@ -100,8 +100,8 @@ def main(arg) :
 
     GLInit()
 
-    glutDisplayFunc(myDisplay)
-    glutIdleFunc(myDisplay)
+    glutDisplayFunc(disp)
+    glutIdleFunc(disp)
 
     glutMainLoop()
 
