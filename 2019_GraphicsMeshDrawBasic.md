@@ -67,58 +67,13 @@ from OpenGL.GL import *
 from math import *
 import numpy as np
 
-l_position= [1.0, 1.0, 1.0, 0.0]
-time = 0.0
-
-def setLightPosition() :
-    global l_position
-
-    glLightfv(GL_LIGHT0, GL_POSITION, l_position)
-
-
-def setLightAndMaterial():
-    l_ambient  = [0.0, 0.0, 0.0]
-    l_diffuse  = [1.0, 1.0, 1.0]
-    l_specular = [1.0, 1.0, 1.0]
-
-    m_ambient  = [1.0, 1.0, 1.0]
-    m_diffuse  = [1.0, 1.0, 0.0]
-    m_specular = [1.0, 1.0, 0.0]
-    m_shine    = [64.0]
-
-    # Light Setting
-    glLightfv(GL_LIGHT0, GL_AMBIENT, l_ambient)
-    glLightfv(GL_LIGHT0, GL_DIFFUSE, l_diffuse)
-    glLightfv(GL_LIGHT0, GL_SPECULAR, l_specular)
-
-    glMaterialfv(GL_FRONT, GL_AMBIENT, m_ambient)
-    glMaterialfv(GL_FRONT, GL_DIFFUSE, m_diffuse)
-    glMaterialfv(GL_FRONT, GL_SPECULAR, m_specular)
-    glMaterialfv(GL_FRONT, GL_SHININESS, m_shine)
-
-
-def myReshape(w, h) :
-    glMatrixMode(GL_PROJECTION)
-    glLoadIdentity()
-    aspRatio = w / h
-    gluPerspective(60, aspRatio, 0.1, 100)
-    glViewport(0, 0, w, h)
-
-
 
 def myDisplay():
-
-    global time
-
+    
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
-    gluLookAt(0,3,1, 0,0,0, 0,1,0)
-
-
-    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
-
-    setLightPosition()
-
+    gluLookAt(1.0, 1.0, 2.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0)
 
     glFlush()
 
@@ -132,7 +87,6 @@ def GLInit() :
     glEnable(GL_LIGHTING)
     glEnable(GL_LIGHT0)
 
-    setLightAndMaterial()
 
 def main(arg) :
     # opengl glut initialization
@@ -146,13 +100,11 @@ def main(arg) :
 
     GLInit()
 
-    glutReshapeFunc(myReshape)
     glutDisplayFunc(myDisplay)
     glutIdleFunc(myDisplay)
 
     glutMainLoop()
 
 
-if __name__ == "__main__" :
-    main(sys.argv)
+main()
 ```
