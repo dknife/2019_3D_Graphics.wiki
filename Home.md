@@ -65,7 +65,7 @@
 
 ##### 복잡한 메시 (ply 파일)
 
-[[실습 6 다른 포맷의 매시 함께 읽기|2019Graphics_class01_mesh0502]]
+[[실습 4 다른 포맷의 매시 함께 읽기|2019Graphics_class01_mesh0502]]
 
 [[실습 7 메시를 정규화하기|2019Graphics_class01_mesh0602]]
 
