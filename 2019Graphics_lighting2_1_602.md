@@ -16,7 +16,24 @@ light_ambient = [0.0, 0.0, 0.0, 0.0]
 light_position = [2.0, 2.0, 2.0, 1.0]
 
 def myCube(length) :
-    glutSolidCube(length)
+    v = length/2.0
+    a = [-v, v,-v]
+    b = [-v, v, v]
+    c = [ v, v, v]
+    d = [ v, v,-v]
+    e = [-v,-v,-v]
+    f = [-v,-v, v]
+    g = [ v,-v, v]
+    h = [ v,-v,-v]
+    glBegin(GL_QUADS)
+    # TOP
+    glVertex3fv(a); glVertex3fv(b); glVertex3fv(c); glVertex3fv(d)
+    # BOTTOM
+    # LEFT
+    # RIGHT
+    # FRONT
+    # BACK
+    glEnd()
 
 def LightAndMaterialSet():
     glLightfv(GL_LIGHT0, GL_DIFFUSE, light_diffuse)
