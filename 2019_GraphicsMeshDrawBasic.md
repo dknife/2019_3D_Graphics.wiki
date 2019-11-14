@@ -66,10 +66,6 @@ from OpenGL.GL import *
 
 from math import *
 import numpy as np
-import Mesh
-
-myMesh = Mesh.Mesh()
-myMesh.load("myMesh.txt")
 
 l_position= [1.0, 1.0, 1.0, 0.0]
 time = 0.0
@@ -123,7 +119,6 @@ def myDisplay():
 
     setLightPosition()
 
-    myMesh.drawPoints()
 
     glFlush()
 
