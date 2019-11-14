@@ -108,6 +108,8 @@ def disp():
             glPushMatrix()
             glTranslatef(i, j, 0.0)
             glMaterialfv(GL_FRONT, GL_DIFFUSE, [random.random(), random.random(), random.random(), 1.0])
+            glMaterialfv(GL_FRONT, GL_SPECULAR, [random.random(), random.random(), random.random(), 1.0])
+            glMaterialfv(GL_FRONT, GL_SHININESS, [128.0*random.random()])
             glutSolidSphere(0.5, 120, 120)
             glPopMatrix()
 
