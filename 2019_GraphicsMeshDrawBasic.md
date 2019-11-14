@@ -12,49 +12,6 @@
 
 ### Mesh.py
 ``` python
-from OpenGL.GLUT import *
-from OpenGL.GLU import *
-from OpenGL.GL import *
-import numpy as np
-
-class Mesh :
-    def __init__(self):
-        self.nV = 0
-        self.nF = 0
-
-
-    def load(self, filename):
-
-        with open(filename, "rt") as mesh :
-
-            # 정점 정보 읽기
-            self.nV = int(next(mesh))
-            print(self.nV)
-            self.verts = np.zeros(shape=(self.nV*3,), dtype='f')
-            for i in range(self.nV) :
-                x,y,z = (next(mesh)).split()
-                self.verts[i*3: i*3+3] = [x,y,z]
-
-
-
-            # 면 정보 읽기
-            self.nF = int(next(mesh))
-            print(self.nF)
-            self.faces = np.zeros(shape=(self.nF*3,), dtype="i")
-            for i in range(self.nF):
-                i0, i1, i2 = (next(mesh)).split()
-                self.faces[i*3:i*3+3] = [i0, i1, i2]
-
-        print(self.verts)
-        print(self.faces)
-
-
-    def drawPoints(self):
-        glPointSize(10)
-        glBegin(GL_POINTS)
-        for i in range(self.nV):
-            glVertex3fv(self.verts[i*3:i*3+3])
-        glEnd()
 
 ```
 
