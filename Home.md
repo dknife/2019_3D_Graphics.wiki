@@ -57,15 +57,13 @@
 
 [테스트 메시 데이터 다운로드](https://drive.google.com/file/d/1M-simlKwt6rQLUwMEvV7DZlc8ZQiggsP/view?usp=sharing) | [[자료출처]](https://people.sc.fsu.edu/~jburkardt/data/ply/ply.html)
 
-[[실습 1 간단한 그리기 코드|2019Graphics_class01_mesh00]]
+[[실습 1 메시 읽기 클래스 작성 시작|2019Graphics_class01_mesh0102]]
 
-[[실습 2 메시 읽기 클래스 작성 시작|2019Graphics_class01_mesh0102]]
+[[실습 2 메시 정점을 읽고 그리기|2019Graphics_class01_mesh0202]]
 
-[[실습 3 메시 정점을 읽고 그리기|2019Graphics_class01_mesh0202]]
+[[실습 3 메시 정점과 면 정보를 읽고 와어어프레임 그리기 준비|2019Graphics_class01_mesh0302]]
 
-[[실습 4 메시 정점과 면 정보를 읽고 와어어프레임 그리기 준비|2019Graphics_class01_mesh0302]]
-
-[[실습 5 와이어프레임 그리기 완성|2019Graphics_class01_mesh0402]]
+[[실습 4 와이어프레임 그리기 완성|2019Graphics_class01_mesh0402]]
 
 ##### 복잡한 메시 (ply 파일)
 
