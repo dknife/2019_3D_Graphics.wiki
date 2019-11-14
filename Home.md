@@ -105,13 +105,15 @@
 
 [[집중광원 두 개 설치 후 위치 이동|2019Graphics_lighting2_1_3]]
 
-[[실습 8-4: 서로 다른 재질을 가진 물체 표현|2019Graphics_lighting2_1_402]]
+[[실습 8-1: glColor3f를 이용하여 물체의 색을 바꾸어 보기 - 실패하는 예|2019Graphics_light2_1_fail]]
 
-[[실습 8-5: 회전하는 큐브|2019Graphics_lighting2_1_5]]
+[[실습 8-2: 서로 다른 재질을 가진 물체 표현|2019Graphics_lighting2_1_402]]
 
-[[실습 8-6: 직접 만든 큐브를 회전시키기 - 미완|2019Graphics_lighting2_1_602]]
+[[실습 8-3: 회전하는 큐브|2019Graphics_lighting2_1_5]]
 
-[[실습 8-7: 직접 만든 큐브를 회전시키기 - 완성|2019Graphics_lighting2_1_702]]
+[[실습 8-4: 직접 만든 큐브를 회전시키기 - 미완|2019Graphics_lighting2_1_602]]
+
+[[실습 8-5: 직접 만든 큐브를 회전시키기 - 완성|2019Graphics_lighting2_1_702]]
 
 #### 분반 1
 
