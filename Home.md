@@ -51,6 +51,8 @@
 
 [[실습 5 glGenTextures와 glBindTexture 사용해 보기|2019Graphics_class01_texture04]]
 
+[[실습 6 두 물체에 서로 다른 텍스처 붙이기|2019Graphics_class01_texture05]]
+
 
 ### 실습 10 메시 2
 
