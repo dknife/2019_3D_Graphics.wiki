@@ -41,6 +41,9 @@
 
 [[실습 2 텍스처 준비|2019Graphics_class01_texture01]]
 
+*** Pillow 설치
+
+[[참고|sdfWERADFWADFSDFAGTAXDF]]
 
 ### 실습 10 메시 2
 
