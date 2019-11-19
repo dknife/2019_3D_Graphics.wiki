@@ -1,8 +1,4 @@
 ``` python
-from OpenGL.GLUT import *
-from OpenGL.GL import *
-from OpenGL.GLU import *
-
 def PrepareTexture() :
     myImage = [
         [255, 0, 0, 255, 255, 0, 0, 255, 0, 0, 0, 255],
