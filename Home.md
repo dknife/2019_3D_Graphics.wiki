@@ -53,6 +53,8 @@
 
 [[실습 6 두 물체에 서로 다른 텍스처 붙이기|2019Graphics_class01_texture05]]
 
+[[실습 7 자동 텍스처 좌표 생성|2019Graphics_class01_texture06]]
+
 
 ### 실습 10 메시 2
 
