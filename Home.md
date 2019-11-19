@@ -41,6 +41,9 @@
 
 [[실습 2 텍스처 준비|2019Graphics_class01_texture01]]
 
+[[실습 3 텍스처 파라미터 조작|2019Graphics_class01_texture02]]
+
+
 *** Pillow 설치
 
 [[참고|sdfWERADFWADFSDFAGTAXDF]]
