@@ -56,5 +56,5 @@ def main() :
     glutMainLoop()
 
 
-main
+main()
 ```
