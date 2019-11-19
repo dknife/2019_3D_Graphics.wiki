@@ -43,10 +43,14 @@
 
 [[실습 3 텍스처 파라미터 조작|2019Graphics_class01_texture02]]
 
-
 *** Pillow 설치
 
 [[참고|sdfWERADFWADFSDFAGTAXDF]]
+
+[[실습 4 이미지를 읽어서 붙이기|2019Graphics_class01_texture03]]
+
+
+
 
 ### 실습 10 메시 2
 
