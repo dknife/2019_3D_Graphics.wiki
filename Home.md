@@ -39,6 +39,8 @@
 
 [[실습 1 텍스처 매핑을 위한 기본 그리기|2019Graphics_class01_texture00]]
 
+[[실습 2 텍스처 준비|2019Graphics_class01_texture01]]
+
 
 ### 실습 10 메시 2
 
