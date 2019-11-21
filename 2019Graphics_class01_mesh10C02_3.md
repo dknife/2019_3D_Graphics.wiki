@@ -57,15 +57,8 @@ class Mesh :
             p0 = self.verts[i0 * 3:i0 * 3 + 3]
             p1 = self.verts[i1 * 3:i1 * 3 + 3]
             p2 = self.verts[i2 * 3:i2 * 3 + 3]
-            p0p1 = p1 - p0
-            p0p2 = p2 - p0
-            N = np.cross(p0p1, p0p2)
-            N = N / np.linalg.norm(N)
-            glNormal3fv(N)
             glVertex3fv(p0)
-            glNormal3fv(N*0.5)
             glVertex3fv(p1)
-            glNormal3fv(N*1.5)
             glVertex3fv(p2)
         glEnd()
 
