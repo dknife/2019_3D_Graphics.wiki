@@ -64,7 +64,7 @@
 
 [[실습 2 Numpy로 정규화 간략화|2019Graphics_class01_mesh10C02_2]]
 
-3. 삼각형 면 그리기 (No Normals)
+[[실습 3 삼각형 면 그리기 (No Normals)|2019Graphics_class01_mesh10C02_3]]
 
 4. 삼각형 면별 법선 계산
 
