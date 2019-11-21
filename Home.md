@@ -62,7 +62,7 @@
 
 [[실습 1 메시 크기 정규화|2019Graphics_class01_mesh10C02_1]]
 
-2. Numpy로 정규화 간략화
+[[실습 2 Numpy로 정규화 간략화|2019Graphics_class01_mesh10C02_2]]
 
 3. 삼각형 면 그리기 (No Normals)
 
