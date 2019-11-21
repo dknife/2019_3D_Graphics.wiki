@@ -66,7 +66,7 @@
 
 [[실습 3 삼각형 면 그리기 (No Normals)|2019Graphics_class01_mesh10C02_3]]
 
-4. 삼각형 면별 법선 계산
+[[실습 4 삼각형 면별 법선 계산|2019Graphics_class01_mesh10C02_3]]
 
 5. 정점별 법선으로 부드럽게
 
