@@ -73,7 +73,6 @@ class Mesh :
                 self.faces[i*3:i*3+3] = [i0, i1, i2]
 
     def drawWire(self):
-        glDisable(GL_LIGHTING)
 
         # 각 면을 그리자
         for i in range(self.nF):
@@ -84,16 +83,13 @@ class Mesh :
             glVertex3fv(self.verts[i2*3:i2*3+3])
             glEnd()
 
-        glEnable(GL_LIGHTING)
-
     def drawPoints(self):
-        glDisable(GL_LIGHTING)
         glPointSize(2)
         glBegin(GL_POINTS)
         for i in range(self.nV):
             glVertex3fv(self.verts[i*3: i*3+3])
         glEnd()
-        glEnable(GL_LIGHTING)
+
 ```
 
 ### main.py
@@ -119,7 +115,9 @@ def disp():
     gluLookAt(1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0)
     angle += 1.1
     glRotatef(angle, 0, 1, 0)
+
     my_mesh.drawWire()
+    glutWireCube(1.0)
 
     glFlush()
 
@@ -129,9 +127,6 @@ def GLInit() :
     # clear color setting
     glClearColor(0, 0, 0, 1)
     glEnable(GL_DEPTH_TEST)
-
-    glEnable(GL_LIGHTING)
-    glEnable(GL_LIGHT0)
 
 
 def main() :
