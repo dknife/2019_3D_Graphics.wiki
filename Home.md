@@ -483,3 +483,5 @@
 [강의 5: 조명 2](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec7_OGLLightingB.pdf)
 
 [강의 6: 텍스처](https://github.com/dknife/2019_3D_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
+
+[강의 7: 다중 텍스처](https://github.com/dknife/2019_3D_Graphics/blob/master/LectureNotes/Lec9_multitexture.pdf)
