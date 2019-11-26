@@ -46,6 +46,8 @@
 
 >> [[실습 3 두 개의 텍스처 stage에 각각 다른 텍스처 바인드|2019Graphics_class01_mtexture0103]]
 
+>> [[실습 4 두 개의 텍스처 stage를 이용하여 주전자 렌더링|2019Graphics_class01_mtexture0104]]
+
 
 ### 실습 11 텍스처
 
