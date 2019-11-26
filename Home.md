@@ -50,6 +50,8 @@
 
 >> [[실습 5 세 개의 텍스처 stage 사용|2019Graphics_class01_mtexture0105]]
 
+>> [[실습 5 세 개의 텍스처 stage 사용 + 텍스처 애니메이션 포함|2019Graphics_class01_mtexture0106]]
+
 ### 실습 11 텍스처
 
 ### 분반 1
