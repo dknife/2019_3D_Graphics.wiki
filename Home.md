@@ -50,9 +50,12 @@
 
 >> [[실습 5 세 개의 텍스처 stage 사용|2019Graphics_class01_mtexture0105]]
 
->> [[실습 5 세 개의 텍스처 stage 사용 + 텍스처 애니메이션 포함|2019Graphics_class01_mtexture0106]]
+>> [[실습 6 세 개의 텍스처 stage 사용 + 텍스처 애니메이션 포함|2019Graphics_class01_mtexture0106]]
 
 [[실습 다중 텍스처 애니메이션 준비|2019Graphics_class01_mtexture02]]
+
+>> [[실습 1 하나의 텍스처를 로드하고 텍스처 좌표 지정|2019Graphics_class01_mtexture0201]]
+
 
 ### 실습 11 텍스처
 
