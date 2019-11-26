@@ -48,6 +48,7 @@
 
 >> [[실습 4 두 개의 텍스처 stage를 이용하여 주전자 렌더링|2019Graphics_class01_mtexture0104]]
 
+>> [[실습 5 세 개의 텍스처 stage 사용|2019Graphics_class01_mtexture0105]]
 
 ### 실습 11 텍스처
 
