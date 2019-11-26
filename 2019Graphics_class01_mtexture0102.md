@@ -6,15 +6,13 @@ from OpenGL.GLU import *
 from PIL import Image
 import numpy as np
 
-texture = glGenTextures(2)
-
 # 1.V texture enable : glEnable(GL_TEXTURE_2D)
 # 2.V texture image load : Pillow package, Image.load
 # 3.V texture image setting : glTexImage2D ( cpu image -> gpu texture memory)
 # 4.V texture parameter setting : glTexParameters... WRAP, Filter setting
 
 angle = 0.0
-texture = []
+texture = glGenTextures(2)
 
 def loadImage(fileName):
     img = Image.open(fileName)
