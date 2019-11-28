@@ -100,10 +100,9 @@
 
 [[실습 6 속도 문제 발생|2019Graphics_class01_mesh10C02_6]]
 
-[[실습 7 속도 문제 해결 - glDrawArray|2019Graphics_class01_mesh10C02_7]]
+[[실습 7 속도 문제 해결 - glDrawArrays|2019Graphics_class01_mesh10C02_7]]
 
-
-8. 속도 개선 - glDrawElement
+[[실습 8 속도 문제 해결 - glDrawElements|2019Graphics_class01_mesh10C02_8]]
 
 
 
