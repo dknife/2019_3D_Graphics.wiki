@@ -70,7 +70,9 @@
 
 [[실습 2 텍스처 준비|2019Graphics_class02_texture01]]
 
-[[실습 3 텍스처 파라미터 조작|2019Graphics_class02_texture02]]
+[[실습 3 텍스처 매핑|2019Graphics_class02_texture02]]
+
+[[실습 4 텍스처 파라미터 조작|2019Graphics_class02_texture03]]
 
 
 ### 분반 1
