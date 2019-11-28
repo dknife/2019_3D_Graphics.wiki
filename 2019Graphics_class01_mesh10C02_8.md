@@ -107,21 +107,6 @@ class Mesh :
         glVertexPointer(3, GL_FLOAT, 0, self.verts)
         glDrawElements(GL_TRIANGLES, self.nF * 3, GL_UNSIGNED_INT, self.faces)
 
-    def drawWire(self):
-        # 각 면을 그리자
-        for i in range(self.nF):
-            glBegin(GL_LINE_LOOP)
-            i0, i1, i2 = self.faces[i*3:i*3+3]
-            glVertex3fv(self.verts[i0*3:i0*3+3])
-            glVertex3fv(self.verts[i1*3:i1*3+3])
-            glVertex3fv(self.verts[i2*3:i2*3+3])
-            glEnd()
-
-    def drawWire_fast(self):
-        glEnableClientState(GL_VERTEX_ARRAY)
-        glVertexPointer(3, GL_FLOAT, 0, self.verts)
-        glDrawElements(GL_TRIANGLES, self.nF * 3, GL_UNSIGNED_INT, self.faces)
-
     def drawPoints(self):
         glPointSize(2)
         glBegin(GL_POINTS)
