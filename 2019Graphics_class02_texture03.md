@@ -1,0 +1,89 @@
+``` python
+from OpenGL.GLUT import *
+from OpenGL.GL import *
+from OpenGL.GLU import *
+
+import numpy as np
+
+def prepare_texture() :
+    # texture mapping 활성화
+    glEnable(GL_TEXTURE_2D)
+
+    # texture image 준비
+    imgW = 512
+    imgH = 512
+    my_image = np.random.randint(0,255, imgW*imgH*3)
+
+    glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB, imgW, imgH, 0,
+                 GL_RGB, GL_UNSIGNED_BYTE,
+                 my_image)
+
+    # texture 파라미터 설정
+    glTexParameterf(GL_TEXTURE_2D,
+                    GL_TEXTURE_WRAP_S, GL_REPEAT)
+    glTexParameterf(GL_TEXTURE_2D,
+                    GL_TEXTURE_WRAP_T, GL_CLAMP)
+    glTexParameterf(GL_TEXTURE_2D,
+                    GL_TEXTURE_MAG_FILTER, GL_NEAREST)
+    glTexParameterf(GL_TEXTURE_2D,
+                    GL_TEXTURE_MIN_FILTER, GL_NEAREST)
+
+def drawQuad() :
+    glBegin(GL_QUADS)
+    glTexCoord2fv([0,0])
+    glVertex3fv([-1, 1, 0])
+    glTexCoord2fv([0,2])
+    glVertex3fv([-1,-1, 0])
+    glTexCoord2fv([2,2])
+    glVertex3fv([ 1,-1, 0])
+    glTexCoord2fv([2,0])
+    glVertex3fv([ 1, 1, 0])
+    glEnd()
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 0.1, 10)
+    glViewport(0, 0, w, h)
+
+def myDisplay():
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,3, 0,0,0, 0,1,0)
+
+    drawQuad()
+
+    glFlush()
+
+    return
+
+def GLInit() :
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    glEnable(GL_DEPTH_TEST)
+    prepare_texture()
+
+def main() :
+    # opengl glut initialization
+    glutInit(sys.argv)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(600,600)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"Texture")
+
+    GLInit()
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+main()
+```
