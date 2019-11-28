@@ -98,9 +98,10 @@
 
 [[실습 5 삼각형 정점별 법선 계산|2019Graphics_class01_mesh10C02_5]]
 
-6. 속도 문제
+[[실습 6 속도 문제 발생|2019Graphics_class01_mesh10C02_6]]
 
-7. 속도 개선 - glDrawArray
+[[실습 7 속도 문제 해결 - glDrawArray|2019Graphics_class01_mesh10C02_7]]
+
 
 8. 속도 개선 - glDrawElement
 
