@@ -63,6 +63,16 @@
 
 ### 실습 11 텍스처
 
+
+### 분반 2
+
+[[실습 1 텍스처 매핑을 위한 기본 그리기|2019Graphics_class01_texture00]]
+
+[[실습 2 텍스처 준비|2019Graphics_class02_texture01]]
+
+[[실습 3 텍스처 파라미터 조작|2019Graphics_class02_texture02]]
+
+
 ### 분반 1
 
 [[실습 1 텍스처 매핑을 위한 기본 그리기|2019Graphics_class01_texture00]]
