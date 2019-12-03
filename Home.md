@@ -40,6 +40,9 @@
 
 >> [[실습 1 윈도우 띄우기|2019Graphics_class01_all_base_01]]
 
+>> [[실습 2 카메라 조작|2019Graphics_class01_all_base_02]]
+
+
 ### 실습 12 다중 텍스쳐
 
 [[실습 다중 텍스처 준비|2019Graphics_class01_mtexture01]]
