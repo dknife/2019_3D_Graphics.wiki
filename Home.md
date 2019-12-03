@@ -42,9 +42,11 @@
 
 >> [[실습 2 카메라 조작|2019Graphics_class01_all_base_02]]
 
->> [[실습 3 다양한 콜백 함수 등록|2019Graphics_class01_all_base_03]]
+>> [[실습 3 다양한 콜백 함수 등록|2019Graphics_class01_all_base_03]] 
 
->> [[실습 4 조명을 달자|2019Graphics_class01_all_base_04]]
+>> [[실습 4 조명을 달자|2019Graphics_class01_all_base_04]] (조명 처리를 위한 기본 API 정의)
+
+>> [[실습 5 조명을 달자|2019Graphics_class01_all_base_05]] (조명 클래스의 구현과 적용)
 
 
 ### 실습 12 다중 텍스쳐
