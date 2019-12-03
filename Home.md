@@ -50,6 +50,9 @@
 
 >> [[실습 6 텍스처 처리 클래스|2019Graphics_class01_all_base_06]]
 
+>> [[실습 7 두 개의 텍스처에 서로 다른 멀티텍스처 적용한 결과|2019Graphics_class01_all_base_07]]
+
+
 ### 실습 12 다중 텍스쳐
 
 [[실습 다중 텍스처 준비|2019Graphics_class01_mtexture01]]
