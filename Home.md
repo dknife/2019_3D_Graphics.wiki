@@ -61,7 +61,7 @@
 
 >> [[실습 0 다중 텍스처 붙이기 결과|2019Graphics_class01_mtexture0200]]
 
->> [[실습 1 다중 텍스처 붙이기 2|2019Graphics_class01_mtexture0201]]
+>> [[실습 1 다중 텍스처 붙이기 2|2019Graphics_class02_mtexture0201]]
 
 
 #### 분반 1
