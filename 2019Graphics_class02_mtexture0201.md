@@ -60,7 +60,8 @@ def GLInit() :
     glEnable(GL_DEPTH_TEST)
     glEnable(GL_LIGHTING)
     glEnable(GL_LIGHT0)
-    glEnable(GL_TEXTURE_2D)
+
+    ##################################################################
     texture = glGenTextures(2)
     glActiveTexture(GL_TEXTURE0)
     glEnable(GL_TEXTURE_2D)
@@ -74,6 +75,7 @@ def GLInit() :
     glEnable(GL_TEXTURE_GEN_T)
     glTexGenf(GL_S, GL_TEXTURE_GEN_MODE, GL_SPHERE_MAP)
     glTexGenf(GL_T, GL_TEXTURE_GEN_MODE, GL_SPHERE_MAP)
+    ##################################################################
 
 def main() :
     # opengl glut initialization
