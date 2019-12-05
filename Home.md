@@ -125,6 +125,8 @@
 
 [[실습 7 자동 텍스처 좌표 생성|2019Graphics_class01_texture06]]
 
+[[실습 8 자동 텍스처 좌표 생성 2|2019Graphics_class01_texture07]] - spheremap
+
 
 ### 실습 10 메시 2
 
