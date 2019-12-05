@@ -101,7 +101,9 @@
 
 [[실습 5 이미지를 불러 텍스처 붙이기|2019Graphics_class02_texture04]]
 
-[[실습 5 glGenTextures, glBindTexture 이용하여 여러 텍스처 사용하기|2019Graphics_class02_texture05]]
+[[실습 6 glGenTextures, glBindTexture 이용하여 여러 텍스처 사용하기|2019Graphics_class02_texture05]]
+
+[[실습 7 텍스처 자동 생성|2019Graphics_class02_texture06]]
 
 ### 분반 1
 
