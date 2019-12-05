@@ -69,6 +69,8 @@
 
 >> [[실습 3 두 장의 텍스처 붙이기|2019Graphics_class02_mtexture0203]]
 
+>> [[실습 4 세 단계 텍스처 매핑과 애니메이션|2019Graphics_class02_mtexture0204]]
+
 #### 분반 1
 
 [[실습 다중 텍스처 준비|2019Graphics_class01_mtexture01]]
