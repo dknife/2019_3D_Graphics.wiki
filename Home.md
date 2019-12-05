@@ -95,6 +95,9 @@
 
 [[실습 4 텍스처 파라미터 조작|2019Graphics_class02_texture03]]
 
+*** Pillow를 설치한다 
+
+[[예제 코드|2019Graphics_class02_loadImage_pillow]]
 
 ### 분반 1
 
