@@ -63,6 +63,9 @@
 
 >> [[실습 1 다중 텍스처 붙이기 2|2019Graphics_class02_mtexture0201]]
 
+#### 텍스처 애니메이션
+
+>> [[실습 2 기본 쿼드 그리기|2019Graphics_class02_mtexture0202]]
 
 #### 분반 1
 
