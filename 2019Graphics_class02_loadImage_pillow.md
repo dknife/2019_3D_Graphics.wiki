@@ -1,6 +1,8 @@
-from PIL import Image
+
 
 ``` python
+from PIL import Image
+
 def loadImage(fileName):
     img = Image.open(fileName)
     img_data = np.array(list(img.getdata()), np.uint8)
