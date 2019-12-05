@@ -57,6 +57,13 @@
 
 ### 실습 12 다중 텍스쳐
 
+#### 분반 2
+
+>> [[실습 0 다중 텍스처 붙이기 결과|2019Graphics_class01_mtexture0200]]
+
+
+#### 분반 1
+
 [[실습 다중 텍스처 준비|2019Graphics_class01_mtexture01]]
 
 >> [[실습 1 하나의 텍스처 붙여 보기|2019Graphics_class01_mtexture0101]]
