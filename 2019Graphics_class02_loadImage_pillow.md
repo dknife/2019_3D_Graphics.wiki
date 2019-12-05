@@ -1,0 +1,10 @@
+from PIL import Image
+
+``` python
+def loadImage(fileName):
+    img = Image.open(fileName)
+    img_data = np.array(list(img.getdata()), np.uint8)
+    imgW, imgH = img.size[0], img.size[1]
+
+    return imgW, imgH, img_data
+```
