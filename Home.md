@@ -46,6 +46,9 @@
 
 >> [[실습 4 텍스처 클래스의 구현|2019Graphics_class02_all_base_04]] 
 
+>> [[실습 5 메시 읽기를 포함한 프로젝트 완성|2019Graphics_class02_all_base_05]] 
+
+
 
 #### 1 분반
 [[메시, 조명, 텍스처 클래스|2019Graphics_class01_all_base]]
