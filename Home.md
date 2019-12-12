@@ -36,6 +36,11 @@
 
 ### 실습 13 종합
 
+#### 2 분반
+
+>> [[실습 1 다양한 콜백 함수가 등록된 기본 프로그램|2019Graphics_class02_all_base_01]] 
+
+#### 1 분반
 [[메시, 조명, 텍스처 클래스|2019Graphics_class01_all_base]]
 
 >> [[실습 1 윈도우 띄우기|2019Graphics_class01_all_base_01]]
