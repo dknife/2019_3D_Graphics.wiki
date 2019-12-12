@@ -42,6 +42,9 @@
 
 >> [[실습 2 조명 처리 클래스의 구현 시작|2019Graphics_class02_all_base_02]] 
 
+>> [[실습 3 조명 처리 클래스의 완성 및 적용|2019Graphics_class02_all_base_03]] 
+
+
 #### 1 분반
 [[메시, 조명, 텍스처 클래스|2019Graphics_class01_all_base]]
 
