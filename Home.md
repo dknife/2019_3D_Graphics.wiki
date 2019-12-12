@@ -40,6 +40,8 @@
 
 >> [[실습 1 다양한 콜백 함수가 등록된 기본 프로그램|2019Graphics_class02_all_base_01]] 
 
+>> [[실습 2 조명 처리 클래스의 구현 시작|2019Graphics_class02_all_base_02]] 
+
 #### 1 분반
 [[메시, 조명, 텍스처 클래스|2019Graphics_class01_all_base]]
 
